@@ -10,6 +10,10 @@ Computational Mathematics @ NITA '27. I build distributed systems, developer too
 - **[QPM](https://github.com/uttam282005/QPM)** — Pacman + AUR package manager panel for end-4's `illogical-impulse` Quickshell config.
 - **[shell-from-scratch](https://github.com/uttam282005/shell-from-scratch)** — Unix shell implemented from scratch in C.
 
+### Agent Skills
+- **[high-agency](https://github.com/uttam282005/high-agency)** — Agent skill applying high-agency mental models, anti-trap diagnostics, and concrete next actions (installable via `npx skills`, Antigravity, Claude Code, and Gemini CLI).
+- **[lesson-forge](https://github.com/uttam282005/lesson-forge)** — Agent skill that generates personalized, linked HTML curricula for CS, math, and software engineering with exercises, quizzes, KaTeX math, and spaced-repetition schedules.
+
 ### Notes & Study Repos
 - **[distributed-systems](https://github.com/uttam282005/distributed-systems)** — Structured notes covering time/ordering, coordination, replication, consensus, transactions, and production systems.
 - **[system-design](https://github.com/uttam282005/system-design)** — Topic-based notes on fundamentals, databases, caching, messaging, LLD, and case studies.
