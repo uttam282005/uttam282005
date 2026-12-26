@@ -11,6 +11,7 @@ Computational Mathematics @ NITA '27. I build distributed systems, developer too
 - **[shell-from-scratch](https://github.com/uttam282005/shell-from-scratch)** — Unix shell implemented from scratch in C.
 
 ### Agent Skills
+- **[first-principles](https://github.com/uttam282005/first-principles)** — Agent skill for deconstructing problems, beliefs, costs, and architectures from first principles and rebuilding from the ground up (based on Farnam Street; installable via `npx skills`, Antigravity, Claude Code, and Gemini CLI).
 - **[high-agency](https://github.com/uttam282005/high-agency)** — Agent skill applying high-agency mental models, anti-trap diagnostics, and concrete next actions (installable via `npx skills`, Antigravity, Claude Code, and Gemini CLI).
 - **[lesson-forge](https://github.com/uttam282005/lesson-forge)** — Agent skill that generates personalized, linked HTML curricula for CS, math, and software engineering with exercises, quizzes, KaTeX math, and spaced-repetition schedules.
 
